@@ -19,24 +19,20 @@ I'm also a **Technical Team Mentor at ICPC New Cairo Academy**, helping students
 - Interested in algorithms, data structures, and software engineering.
 - Always looking for opportunities to learn, build, and improve.
 
----
-
 ### Technical Skills
 
 **Programming Languages**
-
-\
-
+- C++
+- JavaScript (ES6+)
 
 **Frontend Development**
-
-
-
-\
-
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Bootstrap 5
+- API Integration
 
 **Computer Science Fundamentals**
-
 - Object-Oriented Programming (OOP)
 - Data Structures
 - Algorithms
@@ -44,12 +40,9 @@ I'm also a **Technical Team Mentor at ICPC New Cairo Academy**, helping students
 - Competitive Programming
 
 **Tools & Technologies**
-
-
-\
-
-
----
+- Git
+- GitHub
+- Visual Studio Code
 
 ### Experience
 
@@ -59,16 +52,6 @@ I'm also a **Technical Team Mentor at ICPC New Cairo Academy**, helping students
 - Guide students through analyzing and solving programming problems.
 - Help students improve their logical thinking and coding skills.
 - Support students throughout their competitive programming training.
-
----
-
-### Projects
-
-I enjoy building practical projects to apply what I learn and improve my development skills.
-
-\<!-- Add your best projects here -->
-
----
 
 ### GitHub Statistics
 
