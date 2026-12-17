@@ -1,48 +1,92 @@
-## Hey 👋, I'm Mohamed Ahmed!
-<a href='#'><img align='left' alt="linkedin" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/linkedin.svg" height='18px'/></a>
-<a href='#'><img align='left' alt="twitter" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/twitter.svg" height='18px'/></a>
-<a href='#'><img alt="kaggle" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/kaggle.svg" height='18px'/></a>
+# Mohamed Ahmed Nady
+
+### Computer Science Student | Frontend Developer | Competitive Programmer
+
+I'm a Computer Science student at **New Cairo Academy**, interested in software development, problem solving, and building practical web applications.
+
+I enjoy turning ideas into functional web experiences and improving my programming skills through continuous learning and hands-on practice.
+
+I'm also a **Technical Team Mentor at ICPC New Cairo Academy**, helping students understand programming concepts and develop their problem-solving abilities.
+
+---
+
+### About Me
+
+- Studying Computer Science at New Cairo Academy.
+- Focused on Frontend Development and building web applications.
+- Practicing Competitive Programming using C++.
+- Technical Team Mentor at ICPC New Cairo Academy.
+- Interested in algorithms, data structures, and software engineering.
+- Always looking for opportunities to learn, build, and improve.
+
+---
+
+### Technical Skills
+
+**Programming Languages**
+
+\
 
 
-I am a Software Engineer 💻 with strong skills in problem solving and building scalable applications.  
-I specialize in **C++**, **Python**, and **Object-Oriented Programming (OOP)**, and I have solid experience in **Full Stack Development 🌐** and **Machine Learning 🤖**.  
-I enjoy learning new technologies and applying them to create efficient and impactful solutions 🚀.  
-<br/>
-<br/>
+**Frontend Development**
 
-<img align="right" alt="GIF" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" width="360px"/>
 
-### 🧐 More About Me:
 
-- 👨🏻‍💻 &nbsp; I’m a **Software Engineer**
-- 💡 &nbsp; Skilled in **C++, Python, and OOP**
-- 🌐 &nbsp; Experienced in **Full Stack Development**
-- 🤖 &nbsp; Knowledgeable in **Machine Learning**
-- 📚 &nbsp; Always learning and improving my skills
-- 💬 &nbsp; Ask me about anything related to programming or tech
-- 📫 &nbsp; Feel free to connect with me
+\
 
-<br>
 
-### 🔨 Languages and Tools:
-<a href="https://www.python.org" target="_blank"><img align="left" alt="Python" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/python/python.svg"></a>
-<a href="https://isocpp.org/" target="_blank"><img align="left" alt="C++" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/cplusplus/cplusplus.svg"></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img align="left" alt="JavaScript" height ="42px"  src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/javascript/javascript.svg"> </a>
-<a href="https://reactjs.org/" target="_blank"> <img align="left" alt="React" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/react/react.svg"></a>
-<a href="https://nodejs.org" target="_blank"><img align="left" alt="Node.js" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/node/node.svg"></a>
-<a href="https://git-scm.com/" target="_blank"> <img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/git-scm/git-scm.svg" align="left" alt="git" height='42px'/> </a>
+**Computer Science Fundamentals**
 
-<br><br>
+- Object-Oriented Programming (OOP)
+- Data Structures
+- Algorithms
+- Problem Solving
+- Competitive Programming
 
-### 📊 Github Stats
-<a href='#'>
-  
-![Stats Overview](https://raw.githubusercontent.com/rahul-jha98/github-stats-transparent/output/generated/overview.svg)
-![Most Used Languages](https://raw.githubusercontent.com/rahul-jha98/github-stats-transparent/output/generated/languages.svg)
+**Tools & Technologies**
 
-</a>
 
-<br>
+\
 
-### 🛠️ My Projects
-<!-- Add your projects here -->
+
+---
+
+### Experience
+
+**Technical Team Mentor — ICPC New Cairo Academy**
+
+- Explain programming concepts and problem-solving techniques.
+- Guide students through analyzing and solving programming problems.
+- Help students improve their logical thinking and coding skills.
+- Support students throughout their competitive programming training.
+
+---
+
+### Projects
+
+I enjoy building practical projects to apply what I learn and improve my development skills.
+
+\<!-- Add your best projects here -->
+
+---
+
+### GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/>
+\</p>
+
+---
+
+### Connect With Me
+
+\<p>
+&#x20; \<a href="[https://linkedin.com/in/mohamed-ahmed-291268409](https://linkedin.com/in/mohamed-ahmed-291268409)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:mo7amed.a7med.h\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20; \</a>
+\</p>
+
