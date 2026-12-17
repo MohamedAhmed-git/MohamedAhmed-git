@@ -60,6 +60,6 @@ I'm also a **Technical Team Mentor at ICPC New Cairo Academy**, helping students
   <img align="left" alt="LinkedIn" height="35px" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:mo7amed.a7med.h@gmail.com">
+<a href="mo7amed.a7med.h@gmail.com">
   <img align="left" alt="Email" height="35px" src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
